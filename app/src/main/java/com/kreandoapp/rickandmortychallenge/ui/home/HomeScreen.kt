@@ -130,7 +130,10 @@ private fun HomeContent(
                 CharacterItem(
                     modifier = Modifier.fillMaxWidth(),
                     item = character,
-                    onItemClicked = { onItemClicked(character.id) }
+                    onItemClicked = {
+
+                        onItemClicked(character.id)
+                    }
                 )
             }
         }

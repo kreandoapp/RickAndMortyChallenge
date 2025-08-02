@@ -1,4 +1,4 @@
-package com.example.rickandmorty.ui
+package com.kreandoapp.rickandmortychallenge.ui
 
 import androidx.navigation.NavController
 import androidx.navigation.NavGraph.Companion.findStartDestination

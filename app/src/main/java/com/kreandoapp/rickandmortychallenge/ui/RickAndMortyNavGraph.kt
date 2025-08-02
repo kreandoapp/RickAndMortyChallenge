@@ -8,7 +8,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.rickandmorty.ui.Screen
+import com.kreandoapp.rickandmortychallenge.ui.detail.DetailScreen
 
 import com.kreandoapp.rickandmortychallenge.ui.home.HomeScreen
 
@@ -37,9 +37,9 @@ fun RickAndMortyNavGraph(
                 navArgument("id") { type = NavType.IntType }
             )
         ) {
-//            DetailScreen(
-//                upPress = navigateToHome
-//            )
+            DetailScreen(
+                upPress = navigateToHome
+            )
         }
     }
 }

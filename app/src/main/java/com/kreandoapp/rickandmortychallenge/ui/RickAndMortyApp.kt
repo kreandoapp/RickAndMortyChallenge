@@ -3,7 +3,6 @@ package com.kreandoapp.rickandmortychallenge.ui
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.navigation.compose.rememberNavController
-import com.example.rickandmorty.ui.RickAndMortyActions
 import com.kreandoapp.rickandmortychallenge.ui.theme.RickAndMortyChallengeTheme
 
 
