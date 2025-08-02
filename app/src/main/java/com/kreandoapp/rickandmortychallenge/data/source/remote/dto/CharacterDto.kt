@@ -1,6 +1,6 @@
 package com.kreandoapp.rickandmortychallenge.data.source.remote.dto
 
-import com.kreandoapp.rickandmortychallenge.domain.model.Character
+import com.kreandoapp.rickandmortychallenge.domain.model.CharacterModel
 
 data class CharacterDto(
     val created: String,
@@ -17,8 +17,8 @@ data class CharacterDto(
     val url: String
 )
 
-fun CharacterDto.toCharacter(): Character {
-    return Character(
+fun CharacterDto.toCharacter(): CharacterModel {
+    return CharacterModel(
         id = id,
         name = name,
         status = status,
