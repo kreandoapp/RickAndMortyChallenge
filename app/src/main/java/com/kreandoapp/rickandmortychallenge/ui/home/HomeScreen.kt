@@ -141,6 +141,7 @@ private fun HomeContent(
 
     if (isLoading) FullScreenLoading()
 }
+
 @Composable
 fun SearchBar(
     text: String,
@@ -157,6 +158,7 @@ fun SearchBar(
         shape = MaterialTheme.shapes.medium
     )
 }
+
 @Composable
 private fun HomeBottomBar(
     showPrevious: Boolean,
@@ -167,7 +169,8 @@ private fun HomeBottomBar(
     Surface(
         modifier = Modifier
             .fillMaxWidth()
-            .background(Color.Transparent),
+            .background(Color.Transparent)
+            .navigationBarsPadding(),
         tonalElevation = 1.dp,
         color = MaterialTheme.colorScheme.surface
     ) {

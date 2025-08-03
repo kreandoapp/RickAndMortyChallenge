@@ -35,10 +35,6 @@ class HomeViewModel @Inject constructor(
         getCharacters(increase = false)
     }
 
-    fun reset(){
-        currentPage = 1
-        getCharacters(true)
-    }
 
     fun onSearchQueryChanged(query: String) {
         searchQuery = query.ifBlank { null }
